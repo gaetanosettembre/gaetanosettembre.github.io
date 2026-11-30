@@ -161,6 +161,8 @@ h6 {
   margin: 20px auto;
   display: block;
   width: 120px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
   border: 5px solid color-mix(in srgb, var(--default-color), transparent 85%);
 }
 
