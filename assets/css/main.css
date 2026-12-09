@@ -697,38 +697,51 @@ section,
 /*--------------------------------------------------------------
 # Skills Section
 --------------------------------------------------------------*/
-.skills .progress {
-  height: 60px;
-  display: block;
-  background: none;
-  border-radius: 0;
+.skills .skill-card {
+  height: 100%;
+  padding: 24px;
+  background: var(--surface-color);
+  border-radius: 10px;
+  border-top: 3px solid var(--accent-color);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
 }
 
-.skills .progress .skill {
-  color: var(--heading-color);
+.skills .skill-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.skills .skill-card h3 i {
+  color: var(--accent-text-color);
+  font-size: 22px;
+}
+
+.skills .skill-card p {
+  margin-bottom: 14px;
+  font-size: 15px;
+  color: color-mix(in srgb, var(--default-color), transparent 15%);
+}
+
+.skills .skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
   padding: 0;
-  margin: 0 0 6px 0;
-  text-transform: uppercase;
-  display: block;
-  font-weight: 600;
-  font-family: var(--heading-font);
+  list-style: none;
 }
 
-.skills .progress .skill .val {
-  float: right;
-  font-style: normal;
-}
-
-.skills .progress-bar-wrap {
-  background: color-mix(in srgb, var(--default-color), transparent 90%);
-  height: 10px;
-}
-
-.skills .progress-bar {
-  width: 1px;
-  height: 10px;
-  transition: 0.9s;
-  background-color: var(--accent-color);
+.skills .skill-tags li {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent-color), transparent 88%);
+  color: var(--default-color);
+  font-size: 13px;
+  line-height: 1.4;
 }
 
 /*--------------------------------------------------------------
