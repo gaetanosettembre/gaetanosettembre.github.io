@@ -34,12 +34,8 @@
   <link href="assets/img/favicon.png" rel="icon">
   <link rel="apple-touch-icon" sizes="152x152" href="assets/img/favicon_152x152.png">
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap"
-    rel="stylesheet">
+  <!-- Fonts (self-hosted, no requests to Google) -->
+  <link href="assets/css/fonts.css" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -50,7 +46,7 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link href="assets/vendor/academicons/css/academicons.min.css" rel="stylesheet">
 
   <!-- Schema.org Markup -->
   <script type="application/ld+json">
@@ -79,6 +75,17 @@
 <body class="index-page">
 
   <a class="skip-link" href="#main">Skip to main content</a>
+
+  <section id="consent-banner" class="consent-banner" aria-labelledby="consent-title" hidden>
+    <h2 id="consent-title" class="consent-title">External content</h2>
+    <p>The Contact section shows a map from Google Maps. If you load it, Google may collect data such as your
+      IP address and set cookies. This site uses no analytics or tracking.
+      <a href="privacy-policy.html#en-maps">Privacy &amp; Cookie Policy</a></p>
+    <div class="consent-actions">
+      <button type="button" class="btn-site" data-consent="accepted">Accept</button>
+      <button type="button" class="btn-site" data-consent="rejected">Reject</button>
+    </div>
+  </section>
 
   <button type="button" class="header-toggle d-xl-none bi bi-list" aria-label="Open navigation menu"
     aria-expanded="false" aria-controls="header"></button>
@@ -383,13 +390,13 @@
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="Python">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/python/python-original.svg"
+                <img src="assets/img/tools/python-original.svg"
                   style="width: 3rem; height: 3rem;" alt="Python" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="MATLAB">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/matlab/matlab-original.svg"
+                <img src="assets/img/tools/matlab-original.svg"
                   style="width: 3rem; height: 3rem;" alt="MATLAB" />
               </div>
 
@@ -397,39 +404,39 @@
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="PyTorch">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/pytorch/pytorch-original.svg"
+                <img src="assets/img/tools/pytorch-original.svg"
                   style="width: 3rem; height: 3rem;" alt="PyTorch" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="Scikit-Learn">
                 <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/scikitlearn/scikitlearn-original.svg"
+                  src="assets/img/tools/scikitlearn-original.svg"
                   style="width: 3rem; height: 3rem;" alt="Scikit-Learn" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="Pandas">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/pandas/pandas-original.svg"
+                <img src="assets/img/tools/pandas-original.svg"
                   style="width: 3rem; height: 3rem;" alt="Pandas" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="NumPy">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/numpy/numpy-original.svg"
+                <img src="assets/img/tools/numpy-original.svg"
                   style="width: 3rem; height: 3rem;" alt="NumPy" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="Anaconda">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/anaconda/anaconda-original.svg"
+                <img src="assets/img/tools/anaconda-original.svg"
                   style="width: 3rem; height: 3rem;" alt="Anaconda" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="Jupyter">
                 <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/jupyter/jupyter-original-wordmark.svg"
+                  src="assets/img/tools/jupyter-original-wordmark.svg"
                   style="width: 3rem; height: 3rem;" alt="Jupyter" />
               </div>
 
@@ -443,13 +450,13 @@
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="SQL">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/mysql/mysql-original.svg"
+                <img src="assets/img/tools/mysql-original.svg"
                   style="width: 3rem; height: 3rem;" alt="SQL" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="LaTeX">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/latex/latex-original.svg"
+                <img src="assets/img/tools/latex-original.svg"
                   style="width: 3rem; height: 3rem;" alt="LaTeX" />
               </div>
 
@@ -457,31 +464,31 @@
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="Linux">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/linux/linux-original.svg"
+                <img src="assets/img/tools/linux-original.svg"
                   style="width: 3rem; height: 3rem;" alt="Linux" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="Windows">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/windows8/windows8-original.svg"
+                <img src="assets/img/tools/windows8-original.svg"
                   style="width: 3rem; height: 3rem;" alt="Windows" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="Bash">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/bash/bash-original.svg"
+                <img src="assets/img/tools/bash-original.svg"
                   style="width: 3rem; height: 3rem;" alt="Bash" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="Git">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/git/git-original.svg"
+                <img src="assets/img/tools/git-original.svg"
                   style="width: 3rem; height: 3rem;" alt="Git" />
               </div>
               <div style="transition: 0.3s; display: flex; align-items: center;"
                 onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'"
                 title="Docker">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/docker/docker-original.svg"
+                <img src="assets/img/tools/docker-original.svg"
                   style="width: 3rem; height: 3rem;" alt="Docker" />
               </div>
             </div>
@@ -1426,9 +1433,17 @@
                 </div>
               </div>
 
-              <iframe class="contact-map rounded" title="Map: Leonardo S.p.A., Campi Bisenzio (FI)"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d66966.49242656888!2d11.13047382620722!3d43.82265215045326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132a5810f263b247%3A0x1f9e667c8bd6f5ed!2sLeonardo%20S.p.A.!5e0!3m2!1sit!2sit!4v1766413589941!5m2!1sit!2sit"
+              <!-- Google Maps is loaded only after consent (see consent banner / main.js) -->
+              <iframe class="contact-map rounded" title="Map: Leonardo S.p.A., Campi Bisenzio (FI)" hidden
+                data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d66966.49242656888!2d11.13047382620722!3d43.82265215045326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132a5810f263b247%3A0x1f9e667c8bd6f5ed!2sLeonardo%20S.p.A.!5e0!3m2!1sit!2sit!4v1766413589941!5m2!1sit!2sit"
                 allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <div class="map-placeholder rounded" id="map-placeholder">
+                <i aria-hidden="true" class="bi bi-map"></i>
+                <p>The map is provided by Google Maps and is loaded only with your consent.</p>
+                <button type="button" class="btn-site" data-consent="accepted">Load map</button>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Leonardo+S.p.A.+Via+delle+Officine+Galileo+1+Campi+Bisenzio"
+                  target="_blank">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
             </div>
           </div>
 
@@ -1493,13 +1508,18 @@
         <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
         Original template by <a href="https://bootstrapmade.com/">BootstrapMade</a>
       </div>
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy &amp; Cookie Policy</a>
+        <span aria-hidden="true">·</span>
+        <button type="button" class="link-button" id="cookie-settings">Cookie settings</button>
+      </div>
     </div>
 
   </footer>
 
   <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i
-      class="bi bi-arrow-up-short"></i></a>
+      aria-hidden="true" class="bi bi-arrow-up-short"></i></a>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
@@ -1512,19 +1532,6 @@
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
 
-  <!-- Statcounter code for My personal website https://gaetanosettembre.github.io/ on Google Sites (new) -->
-  <script type="text/javascript">
-    var sc_project = 13045534;
-    var sc_invisible = 1;
-    var sc_security = "e1932328"; 
-  </script>
-  <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
-  <noscript>
-    <div class="statcounter"><a title="site stats" href="https://statcounter.com/" target="_blank"><img
-          class="statcounter" src="https://c.statcounter.com/13045534/0/e1932328/1/" alt="site stats"
-          referrerPolicy="no-referrer-when-downgrade"></a></div>
-  </noscript>
-  <!-- End of Statcounter Code -->
 
 </body>
 

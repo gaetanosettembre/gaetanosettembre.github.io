@@ -1589,3 +1589,105 @@ button:focus-visible,
   height: 1px;
   overflow: hidden;
 }
+
+/*--------------------------------------------------------------
+# Consent banner, map placeholder, footer links
+--------------------------------------------------------------*/
+.consent-banner {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10000;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  background: var(--surface-color);
+  color: var(--default-color);
+  border-radius: 10px;
+  border-top: 3px solid var(--accent-text-color);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.2);
+}
+
+@media (min-width: 1200px) {
+  /* keep clear of the fixed sidebar on desktop */
+  .consent-banner {
+    left: 316px;
+  }
+}
+
+.consent-banner[hidden] {
+  display: none;
+}
+
+.consent-banner .consent-title {
+  margin-bottom: 6px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.consent-banner p {
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+.consent-banner .consent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Accept and Reject look the same on purpose (equal prominence) */
+.consent-banner .consent-actions .btn-site {
+  flex: 1 1 120px;
+}
+
+.contact .contact-map[hidden],
+.contact .map-placeholder[hidden] {
+  display: none;
+}
+
+.contact .map-placeholder {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 320px;
+  padding: 24px;
+  text-align: center;
+  background: color-mix(in srgb, var(--accent-color), transparent 92%);
+}
+
+.contact .map-placeholder i {
+  font-size: 32px;
+  color: var(--accent-text-color);
+}
+
+.contact .map-placeholder p {
+  max-width: 320px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.footer .footer-links {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.link-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-text-color);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.link-button:hover {
+  color: var(--heading-color);
+}
