@@ -76,17 +76,6 @@
 
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <section id="consent-banner" class="consent-banner" aria-labelledby="consent-title" hidden>
-    <h2 id="consent-title" class="consent-title">External content</h2>
-    <p>The Contact section shows a map from Google Maps. If you load it, Google may collect data such as your
-      IP address and set cookies. This site uses no analytics or tracking.
-      <a href="privacy-policy.html#en-maps">Privacy &amp; Cookie Policy</a></p>
-    <div class="consent-actions">
-      <button type="button" class="btn-site" data-consent="accepted">Accept</button>
-      <button type="button" class="btn-site" data-consent="rejected">Reject</button>
-    </div>
-  </section>
-
   <button type="button" class="header-toggle d-xl-none bi bi-list" aria-label="Open navigation menu"
     aria-expanded="false" aria-controls="header"></button>
 
@@ -1433,17 +1422,10 @@
                 </div>
               </div>
 
-              <!-- Google Maps is loaded only after consent (see consent banner / main.js) -->
-              <iframe class="contact-map rounded" title="Map: Leonardo S.p.A., Campi Bisenzio (FI)" hidden
-                data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d66966.49242656888!2d11.13047382620722!3d43.82265215045326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132a5810f263b247%3A0x1f9e667c8bd6f5ed!2sLeonardo%20S.p.A.!5e0!3m2!1sit!2sit!4v1766413589941!5m2!1sit!2sit"
-                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-              <div class="map-placeholder rounded" id="map-placeholder">
-                <i aria-hidden="true" class="bi bi-map"></i>
-                <p>The map is provided by Google Maps and is loaded only with your consent.</p>
-                <button type="button" class="btn-site" data-consent="accepted">Load map</button>
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=Leonardo+S.p.A.+Via+delle+Officine+Galileo+1+Campi+Bisenzio"
-                  target="_blank">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
-              </div>
+              <iframe class="contact-map rounded" title="Map: Leonardo S.p.A., Campi Bisenzio (FI)"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=11.1385%2C43.8368%2C11.1625%2C43.8488&amp;layer=mapnik&amp;marker=43.842774%2C11.150532" loading="lazy"></iframe>
+              <p class="map-link"><a href="https://www.openstreetmap.org/?mlat=43.842774&amp;mlon=11.150532#map=16/43.842774/11.150532" target="_blank">View larger map<span
+                    class="visually-hidden"> (opens in a new tab)</span></a></p>
             </div>
           </div>
 
@@ -1507,11 +1489,6 @@
         <!-- Licensing information: https://bootstrapmade.com/license/ -->
         <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
         Original template by <a href="https://bootstrapmade.com/">BootstrapMade</a>
-      </div>
-      <div class="footer-links">
-        <a href="privacy-policy.html">Privacy &amp; Cookie Policy</a>
-        <span aria-hidden="true">·</span>
-        <button type="button" class="link-button" id="cookie-settings">Cookie settings</button>
       </div>
     </div>
 

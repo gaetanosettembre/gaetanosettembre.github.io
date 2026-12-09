@@ -255,62 +255,6 @@
   window.addEventListener("load", initPhotoGallery);
 
   /**
-   * Consent for Google Maps (the only third-party content on the site).
-   * The choice is stored in localStorage; the map iframe gets its src only after consent.
-   */
-  const CONSENT_KEY = 'consent-google-maps';
-  const consentBanner = document.querySelector('#consent-banner');
-  const mapFrame = document.querySelector('.contact-map');
-  const mapPlaceholder = document.querySelector('#map-placeholder');
-
-  function readConsent() {
-    try {
-      return localStorage.getItem(CONSENT_KEY);
-    } catch (err) {
-      return null;
-    }
-  }
-
-  function applyConsent(choice) {
-    if (!mapFrame || !mapPlaceholder) return;
-    if (choice === 'accepted') {
-      if (!mapFrame.getAttribute('src')) mapFrame.setAttribute('src', mapFrame.dataset.src);
-      mapFrame.hidden = false;
-      mapPlaceholder.hidden = true;
-    } else {
-      mapFrame.removeAttribute('src');
-      mapFrame.hidden = true;
-      mapPlaceholder.hidden = false;
-    }
-  }
-
-  function saveConsent(choice) {
-    try {
-      localStorage.setItem(CONSENT_KEY, choice);
-    } catch (err) {
-      // storage unavailable: the choice applies to this page view only
-    }
-    applyConsent(choice);
-    if (consentBanner) consentBanner.hidden = true;
-  }
-
-  document.querySelectorAll('[data-consent]').forEach(btn => {
-    btn.addEventListener('click', () => saveConsent(btn.dataset.consent));
-  });
-
-  const cookieSettings = document.querySelector('#cookie-settings');
-  if (cookieSettings && consentBanner) {
-    cookieSettings.addEventListener('click', () => {
-      consentBanner.hidden = false;
-      consentBanner.querySelector('button').focus();
-    });
-  }
-
-  const savedConsent = readConsent();
-  applyConsent(savedConsent);
-  if (consentBanner && !savedConsent) consentBanner.hidden = false;
-
-  /**
    * Email shown only to people (built by script, not present in the HTML source)
    */
   document.querySelectorAll('.js-email').forEach(el => {
