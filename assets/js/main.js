@@ -10,16 +10,43 @@
   "use strict";
 
   /**
-   * Header toggle
+   * Respect the "reduce motion" system setting
    */
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /**
+   * Header toggle
+   * On small screens the sidebar is off-canvas: while it is closed it is made
+   * inert, so keyboard and screen-reader users don't land on invisible links.
+   */
+  const header = document.querySelector('#header');
   const headerToggleBtn = document.querySelector('.header-toggle');
+  const desktopQuery = window.matchMedia('(min-width: 1200px)');
+
+  function syncHeaderState() {
+    const open = header.classList.contains('header-show');
+    header.inert = !desktopQuery.matches && !open;
+    headerToggleBtn.setAttribute('aria-expanded', String(open));
+    headerToggleBtn.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+  }
 
   function headerToggle() {
-    document.querySelector('#header').classList.toggle('header-show');
+    header.classList.toggle('header-show');
     headerToggleBtn.classList.toggle('bi-list');
     headerToggleBtn.classList.toggle('bi-x');
+    syncHeaderState();
   }
   headerToggleBtn.addEventListener('click', headerToggle);
+  desktopQuery.addEventListener('change', syncHeaderState);
+  syncHeaderState();
+
+  // Escape closes the mobile menu and returns focus to the toggle
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && header.classList.contains('header-show')) {
+      headerToggle();
+      headerToggleBtn.focus();
+    }
+  });
 
   /**
    * Hide mobile nav on same-page/hash links
@@ -69,7 +96,7 @@
     e.preventDefault();
     window.scrollTo({
       top: 0,
-      behavior: 'smooth'
+      behavior: reduceMotion ? 'auto' : 'smooth'
     });
   });
 
@@ -84,19 +111,22 @@
       duration: 600,
       easing: 'ease-in-out',
       once: true,
-      mirror: false
+      mirror: false,
+      disable: reduceMotion
     });
   }
   window.addEventListener('load', aosInit);
 
   /**
-   * Init typed.js
+   * Init typed.js (static text when reduced motion is requested)
    */
   const selectTyped = document.querySelector('.typed');
   if (selectTyped) {
     let typed_strings = selectTyped.getAttribute('data-typed-items');
     typed_strings = typed_strings.split(',');
-    new Typed('.typed', {
+    if (reduceMotion) {
+      selectTyped.textContent = typed_strings[0].trim();
+    } else new Typed('.typed', {
       strings: typed_strings,
       loop: true,
       typeSpeed: 100,
@@ -159,7 +189,7 @@
   function initPhotoGallery() {
     const photoGallerySlider = document.querySelector('.photogallery-slider');
     if (photoGallerySlider) {
-      new Swiper(photoGallerySlider, {
+      const gallerySwiper = new Swiper(photoGallerySlider, {
         slidesPerView: 1,
         spaceBetween: 30,
         loop: true,
@@ -191,6 +221,34 @@
           },
         },
       });
+
+      // Pause/play control for the slideshow (WCAG 2.2.2); paused from the start with reduced motion
+      const galleryToggle = document.querySelector('.gallery-toggle');
+      let userPaused = false;
+
+      function setGalleryPaused(paused) {
+        userPaused = paused;
+        if (paused) {
+          gallerySwiper.autoplay.stop();
+        } else {
+          gallerySwiper.autoplay.start();
+        }
+        if (galleryToggle) {
+          galleryToggle.setAttribute('aria-pressed', String(paused));
+          galleryToggle.textContent = paused ? 'Play slideshow' : 'Pause slideshow';
+        }
+      }
+
+      // Swiper resumes autoplay on pointer leave / tab focus: keep it stopped if the user paused it
+      const keepPaused = () => { if (userPaused) gallerySwiper.autoplay.stop(); };
+      gallerySwiper.on('autoplayResume', keepPaused);
+      gallerySwiper.on('autoplayStart', keepPaused);
+      photoGallerySlider.addEventListener('pointerleave', keepPaused);
+
+      if (galleryToggle) {
+        galleryToggle.addEventListener('click', () => setGalleryPaused(!userPaused));
+      }
+      if (reduceMotion) setGalleryPaused(true);
     }
   }
 
@@ -207,7 +265,7 @@
           let scrollMarginTop = getComputedStyle(section).scrollMarginTop;
           window.scrollTo({
             top: section.offsetTop - parseInt(scrollMarginTop),
-            behavior: 'smooth'
+            behavior: reduceMotion ? 'auto' : 'smooth'
           });
         }, 100);
       }

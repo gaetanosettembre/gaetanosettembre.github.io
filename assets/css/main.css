@@ -237,7 +237,9 @@ h6 {
   left: 0;
 }
 
-.header .header-toggle {
+.header-toggle {
+  border: 0;
+  padding: 0;
   color: var(--contrast-color);
   background-color: var(--accent-color);
   font-size: 22px;
@@ -255,7 +257,7 @@ h6 {
   transition: background-color 0.3s;
 }
 
-.header .header-toggle:hover {
+.header-toggle:hover {
   color: var(--contrast-color);
   background-color: color-mix(in srgb, var(--accent-color) 90%, white 15%);
 }
@@ -615,7 +617,7 @@ section,
   font-size: 26px;
 }
 
-.hero p span {
+.hero p span span {
   letter-spacing: 1px;
   border-bottom: 2px solid var(--accent-color);
 }
@@ -1406,5 +1408,103 @@ section,
   .photogallery-slider .swiper-button-prev:after,
   .photogallery-slider .swiper-button-next:after {
     font-size: 16px;
+  }
+}
+/*--------------------------------------------------------------
+# Accessibility
+--------------------------------------------------------------*/
+:root {
+  /* Darker shade of the accent colour for text: >= 4.5:1 on white and light sections */
+  --accent-text-color: #2e7a82;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100000;
+  padding: 10px 16px;
+  background: #040b14;
+  color: #fff;
+  border-radius: 0 0 6px 0;
+}
+
+.skip-link:focus {
+  left: 0;
+  color: #fff;
+}
+
+/* Links inside text: readable contrast and not identified by colour alone */
+main p a:not(.btn-site),
+main li a,
+.footer a {
+  color: var(--accent-text-color);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+main p a:not(.btn-site):hover,
+main li a:hover,
+.footer a:hover {
+  color: var(--heading-color);
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--accent-text-color);
+  outline-offset: 2px;
+}
+
+.header a:focus-visible,
+.header-toggle:focus-visible,
+.dark-background a:focus-visible {
+  outline-color: #fff;
+}
+
+.btn-site {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--accent-text-color);
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.btn-site:hover,
+.btn-site:focus-visible {
+  background: #235f66;
+  color: #fff;
+}
+
+.pub-title-link {
+  color: var(--heading-color);
+  text-decoration: none;
+}
+
+.pub-title-link:hover,
+.pub-title-link:focus-visible {
+  color: var(--accent-text-color);
+  text-decoration: underline;
+}
+
+.gallery-toggle {
+  margin-top: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

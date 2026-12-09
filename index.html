@@ -78,8 +78,12 @@
 
 <body class="index-page">
 
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <button type="button" class="header-toggle d-xl-none bi bi-list" aria-label="Open navigation menu"
+    aria-expanded="false" aria-controls="header"></button>
+
   <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
 
     <div class="profile-img">
       <img src="assets/img/profile_2026_400.jpg" alt="Profile photo of Gaetano Settembre"
@@ -98,46 +102,45 @@
 
     <div class="social-links text-center">
       <a href="https://scholar.google.com/citations?hl=it&user=LheWAmcAAAAJ&view_op=list_works&sortby=pubdate"
-        target="_blank" class="icon icon-xs"><i class="ai ai-google-scholar"></i></a>
-      <a href="https://www.researchgate.net/profile/Gaetano-Settembre" target="_blank" class="researchgate"><i
+        target="_blank" class="icon icon-xs" aria-label="Google Scholar (opens in a new tab)"><i aria-hidden="true" class="ai ai-google-scholar"></i></a>
+      <a href="https://www.researchgate.net/profile/Gaetano-Settembre" target="_blank" class="researchgate" aria-label="ResearchGate (opens in a new tab)"><i
           class="ai ai-researchgate"></i></a>
-      <a href="https://orcid.org/0000-0002-0592-8575" target="_blank" class="orcid"><i class="ai ai-orcid"></i></a>
-      <a href="https://www.scopus.com/authid/detail.uri?authorId=58160803600" target="_blank" class="scopus"><i
+      <a href="https://orcid.org/0000-0002-0592-8575" target="_blank" class="orcid" aria-label="ORCID (opens in a new tab)"><i aria-hidden="true" class="ai ai-orcid"></i></a>
+      <a href="https://www.scopus.com/authid/detail.uri?authorId=58160803600" target="_blank" class="scopus" aria-label="Scopus (opens in a new tab)"><i
           class="ai ai-scopus"></i></a>
-      <a href="https://www.webofscience.com/wos/author/record/HOF-3514-2023" target="_blank" class="clarivate"><i
+      <a href="https://www.webofscience.com/wos/author/record/HOF-3514-2023" target="_blank" class="clarivate" aria-label="Web of Science (opens in a new tab)"><i
           class="ai ai-clarivate"></i></a>
-      <a href="https://www.linkedin.com/in/gaetano-settembre/" target="_blank" class="linkedin"><i
+      <a href="https://www.linkedin.com/in/gaetano-settembre/" target="_blank" class="linkedin" aria-label="LinkedIn (opens in a new tab)"><i
           class="bi bi-linkedin"></i></a>
     </div>
 
     <nav id="navmenu" class="navmenu">
       <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i>About me</a></li>
-        <li><a href="#skills"><i class="bi bi-tools navicon"></i>Skills</a></li>
-        <li><a href="#resume"><i class="bi bi-card-list navicon"></i>Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-vector-pen navicon"></i> Publications</a></li>
-        <li><a href="#services"><i class="bi bi-activity navicon"></i> Activities</a></li>
-        <li><a href="#photogallery"><i class="bi bi-images navicon"></i> Photo Gallery</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+        <li><a href="#hero" class="active"><i aria-hidden="true" class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="#about"><i aria-hidden="true" class="bi bi-person navicon"></i>About me</a></li>
+        <li><a href="#skills"><i aria-hidden="true" class="bi bi-tools navicon"></i>Skills</a></li>
+        <li><a href="#resume"><i aria-hidden="true" class="bi bi-card-list navicon"></i>Resume</a></li>
+        <li><a href="#portfolio"><i aria-hidden="true" class="bi bi-vector-pen navicon"></i> Publications</a></li>
+        <li><a href="#services"><i aria-hidden="true" class="bi bi-activity navicon"></i> Activities</a></li>
+        <li><a href="#photogallery"><i aria-hidden="true" class="bi bi-images navicon"></i> Photo Gallery</a></li>
+        <li><a href="#contact"><i aria-hidden="true" class="bi bi-envelope navicon"></i> Contact</a></li>
       </ul>
     </nav>
 
   </header>
 
-  <main class="main">
+  <main class="main" id="main">
 
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
 
-      <img src="assets/img/AI4E_MOOC_ASpot.jpg" alt="Background pattern" data-aos="fade-in" class="" style="opacity: 0.45;">
+      <img src="assets/img/AI4E_MOOC_ASpot.jpg" alt="" data-aos="fade-in" class="" style="opacity: 0.45;">
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <h2>Gaetano Settembre</h2>
-        <p>I'm <span class="typed"
-            data-typed-items="EO Sensor Systems Engineer, AI/ML Engineer, Ph.D. in Computer Science and Mathematics, Data Scientist, Computer Scientist">
-          </span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span
-            class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <p><span aria-hidden="true">I'm <span class="typed"
+            data-typed-items="EO Sensor Systems Engineer, AI/ML Engineer, Ph.D. in Computer Science and Mathematics, Data Scientist, Computer Scientist"></span></span>
+          <span class="visually-hidden">EO Sensor Systems Engineer, AI/ML Engineer, Ph.D. in Computer Science and Mathematics, Data Scientist, Computer Scientist.</span></p>
         <br>
         <br>
         <p class="fst-italic">
@@ -154,7 +157,7 @@
 
       <div class="container section-title" data-aos="fade-up">
         <h2>About me</h2>
-        <p style="text-align: justify;">
+        <p>
           I am an EO Sensor Systems and AI/ML Engineer at <a href="https://space.leonardo.com/it/" target="_blank">Leonardo S.p.A. - Space Division</a>.
           My work focuses on the development and implementation of AI/ML-based on-board processing solutions for
           innovative satellite payloads, designing intelligent near real-time data pipelines that
@@ -195,7 +198,7 @@
         <br>
 
         <div class="col-md-12 text-left">
-          <a href="assets/cv/CV_SettembreG.pdf" target="_blank"><button>Curriculum Vitae</button></a>
+          <a href="assets/cv/CV_SettembreG.pdf" target="_blank" class="btn-site">Curriculum Vitae<span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
         </div>
       </div>
       <!--<br>
@@ -215,7 +218,7 @@
       <br>
       <div class="container section-title" data-aos="fade-up">
         <h2 style="font-size:22px;">News 🎉</h2>
-        <ul id="news-list" class="collapsed">
+        <ul id="news-list">
           <li><strong>[Dec '26]</strong> I have joined the EO Sensor Systems (Performance) and R&D team at <a href="https://space.leonardo.com/it/home" target="_blank">Leonardo S.p.A. - Space Division</a> as an EO Sensor System and AI/ML Engineer.</li>
           <li><strong>[Feb '26]</strong> Our Special Session proposal on <a
               href="https://gaetanosettembre.github.io/insight-icts4ehealth-2026/" target="_blank">INtelligent Systems
@@ -275,25 +278,28 @@
               target="_blank">2024 IEEE International Geoscience And Remote Sensing Symposium</a>, July 07-14, 2024,
             Athens, Greece.</li>
         </ul>
-        <button id="toggle-news">Expand News</button>
+        <button id="toggle-news" type="button" class="btn-site" aria-expanded="true" aria-controls="news-list">Show fewer news</button>
       </div>
 
       <script>
-        const newsList = document.getElementById('news-list');
-        const toggleButton = document.getElementById('toggle-news');
+        (function () {
+          const newsList = document.getElementById('news-list');
+          const toggleButton = document.getElementById('toggle-news');
+          const items = Array.from(newsList.children);
+          const VISIBLE = 3;
 
-        toggleButton.addEventListener('click', () => {
-          newsList.classList.toggle('collapsed');
-          toggleButton.textContent = newsList.classList.contains('collapsed') ? 'Expand News' : 'Collapse News';
-        });
+          function setNewsExpanded(expanded) {
+            items.forEach((item, i) => { item.hidden = !expanded && i >= VISIBLE; });
+            toggleButton.setAttribute('aria-expanded', String(expanded));
+            toggleButton.textContent = expanded ? 'Show fewer news' : 'Show all news (' + items.length + ')';
+          }
+
+          setNewsExpanded(false);
+          toggleButton.addEventListener('click', () => {
+            setNewsExpanded(toggleButton.getAttribute('aria-expanded') !== 'true');
+          });
+        })();
       </script>
-
-      <style>
-        .collapsed {
-          max-height: 120px;
-          overflow: hidden;
-        }
-      </style>
 
 
     </section><!-- /About Section -->
@@ -317,7 +323,7 @@
             <div class="progress">
               <span class="skill"><span>Machine Learning & Deep Learning</span> <i class="val">95%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" role="progressbar" aria-label="Machine Learning &amp; Deep Learning" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
                 </div>
               </div>
             </div>
@@ -325,7 +331,7 @@
             <div class="progress">
               <span class="skill"><span>Python & Scientific Libraries</span> <i class="val">90%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" role="progressbar" aria-label="Python &amp; Scientific Libraries" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                 </div>
               </div>
             </div>
@@ -333,7 +339,7 @@
             <div class="progress">
               <span class="skill"><span>Remote Sensing & Earth Observation</span> <i class="val">90%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" role="progressbar" aria-label="Remote Sensing &amp; Earth Observation" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                 </div>
               </div>
             </div>
@@ -345,7 +351,7 @@
             <div class="progress">
               <span class="skill"><span>Medical Imaging and Health Informatics</span> <i class="val">85%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" role="progressbar" aria-label="Medical Imaging and Health Informatics" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
                 </div>
               </div>
             </div>
@@ -353,7 +359,7 @@
             <div class="progress">
               <span class="skill"><span>Data Analysis & Visualization</span> <i class="val">90%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" role="progressbar" aria-label="Data Analysis &amp; Visualization" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                 </div>
               </div>
             </div>
@@ -361,7 +367,7 @@
             <div class="progress">
               <span class="skill"><span>Research & Scientific Writing</span> <i class="val">90%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" role="progressbar" aria-label="Research &amp; Scientific Writing" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                 </div>
               </div>
             </div>
@@ -550,9 +556,9 @@
               <h4>Ph.D. in Computer Science and Mathematics</h4>
               <h5>Oct 2022 - Oct 2025</h5>
               <p><em><img src="assets/img/logos/uniba_logo.png" alt="Uniba Logo"> University of Bari Aldo Moro, IT</em></p>
-              <p style="text-align: justify;">Scholarship D.M. 352/22 in agreement with the company Planetek Italia
+              <p>Scholarship D.M. 352/22 in agreement with the company Planetek Italia
                 S.r.l., for Curriculum 2 Mathematics (ex. MAT/08, now MATH-05/A), with theme bound by title: <em
-                  style="color: var(--accent-color);">"Low-rank models for the
+                  style="color: var(--accent-text-color);">"Low-rank models for the
                   analysis of Earth Observation data focusing on coastal and marine environments"</em>.
                 The research project focuses on studying and developing low rank approximation (LRA) computational
                 models able to integrate heterogeneous data,
@@ -571,7 +577,7 @@
               <h4>Short Master — Generative AI: From Theory to Practice</h4>
               <h5>Dec 2025 - Present</h5>
               <p><em>University of Bari Aldo Moro, IT</a></em></p>
-              <p style="text-align: justify;"> 100-hour (4 CFU) Short Master. Link <a href="https://master-generativeai.github.io" target="_blank">here. </a> The program covers: </p>
+              <p> 100-hour (4 CFU) Short Master. Link <a href="https://master-generativeai.github.io" target="_blank">here. </a> The program covers: </p>
               <ul>
                 <li><strong>Foundations & Large Language Models (LLMs):</strong> Transformer architecture, attention mechanism, capabilities/limits, AI governance.</li>
                 <li><strong>Prompt Engineering:</strong> zero-/few-shot, Chain-of-Thought and Tree-of-Thoughts techniques.</li>
@@ -584,7 +590,7 @@
               <h4>M.Sc. degree (Hons.) in Data Science</h4>
               <h5>Sep 2019 - Mar 2022</h5>
               <p><em><img src="assets/img/logos/uniba_logo.png" alt="Uniba Logo"> University of Bari Aldo Moro, IT</em></p>
-              <p style="text-align: justify;"> Data Mining, Machine Learning, Mathematics and programming for Data
+              <p> Data Mining, Machine Learning, Mathematics and programming for Data
                 Science, Management of structured and unstructured data,
                 Processing of sensitive data, Statistical modeling, Numerical methods for Data Science, Management and
                 analysis of Big Data,
@@ -611,7 +617,7 @@
               <h4>B.Sc. in Computer Science</h4>
               <h5>Sept 2015 - Apr 2019</h5>
               <p><em><img src="assets/img/logos/uniba_logo.png" alt="Uniba Logo"> University of Bari Aldo Moro, IT</em></p>
-              <p style="text-align: justify;"> Problem solving and software development, Discrete mathematics, Computer
+              <p> Problem solving and software development, Discrete mathematics, Computer
                 architecture, Operating systems, English for IT, Programming laboratory; Algorithms and data structures,
                 Databases, Statistics, Software engineering, Advanced programming methods, Mathematical analysis,
                 Numerical calculation; Computer networks, Knowledge engineering, Usability and UX, Information
@@ -653,7 +659,7 @@
 
       <div class="container">
 
-        <h5 class="title mb-4">Published Articles</h5>
+        <h3 class="title mb-4 fs-5">Published Articles</h3>
 
 
 
@@ -664,27 +670,24 @@
               style="border-radius: 10px; border-left: 4px solid var(--accent-color) !important;">
               <div class="card-body" style="padding: 1rem;">
                 <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h5 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
-                    <a href="https://doi.org/10.1007/978-3-032-11381-8_12" target="_blank"
-                      style="color: var(--heading-color); text-decoration: none;"
-                      onmouseover="this.style.color='var(--accent-color)'"
-                      onmouseout="this.style.color='var(--heading-color)'">
+                  <h4 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
+                    <a href="https://doi.org/10.1007/978-3-032-11381-8_12" target="_blank" class="pub-title-link">
                       AI in Pediatric Urology: Deep Learning-based Approach supporting Posterior Urethral Valves
                       Diagnosis on VCUG Imaging
                     </a>
-                  </h5>
+                  </h4>
                   <span class="badge bg-primary rounded-pill"
                     style="font-size: 0.75rem; padding: 0.5em 0.8em; margin-left:15px; white-space:nowrap;">
-                    <i class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
+                    <i aria-hidden="true" class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
                   </span>
                 </div>
                 <p class="card-text mb-1" style="font-size: 0.95rem; color: #444;">
-                  <i class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i>C. Russo,
+                  <i aria-hidden="true" class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i>C. Russo,
                   <u>G. Settembre</u>, G. Gargano, M.S. de Biase, R. De
                   Fazio
                 </p>
                 <p class="card-text mb-0" style="font-size: 0.9rem; color: #666; font-style: italic;">
-                  <i class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Proceedings of
+                  <i aria-hidden="true" class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Proceedings of
                   Image Analysis and Processing - ICIAP 2025
                   Workshops. Lecture Notes in Computer Science, vol 16170, pp. 138-149.
                 </p>
@@ -697,26 +700,23 @@
               style="border-radius: 10px; border-left: 4px solid var(--accent-color) !important;">
               <div class="card-body" style="padding: 1rem;">
                 <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h5 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
-                    <a href="https://doi.org/10.1016/j.procs.2025.09.626" target="_blank"
-                      style="color: var(--heading-color); text-decoration: none;"
-                      onmouseover="this.style.color='var(--accent-color)'"
-                      onmouseout="this.style.color='var(--heading-color)'">
+                  <h4 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
+                    <a href="https://doi.org/10.1016/j.procs.2025.09.626" target="_blank" class="pub-title-link">
                       Superpixel-based plastic litter detection in UAV hyperspectral imaging using spectral-textural
                       features
                     </a>
-                  </h5>
+                  </h4>
                   <span class="badge bg-primary rounded-pill"
                     style="font-size: 0.75rem; padding: 0.5em 0.8em; margin-left:15px; white-space:nowrap;">
-                    <i class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
+                    <i aria-hidden="true" class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
                   </span>
                 </div>
                 <p class="card-text mb-1" style="font-size: 0.95rem; color: #444;">
-                  <i class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
+                  <i aria-hidden="true" class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
                     Settembre</u>, G. Gargano, N. Del Buono
                 </p>
                 <p class="card-text mb-0" style="font-size: 0.9rem; color: #666; font-style: italic;">
-                  <i class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Proceedings of
+                  <i aria-hidden="true" class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Proceedings of
                   Knowledge Based and Intelligent information
                   and Engineering Systems, KES 2025. Procedia Computer Science, vol. 270, pp. 4997-5006.
                 </p>
@@ -729,25 +729,22 @@
               style="border-radius: 10px; border-left: 4px solid var(--accent-color) !important;">
               <div class="card-body" style="padding: 1rem;">
                 <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h5 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
-                    <a href="https://doi.org/10.1016/j.procs.2025.09.620" target="_blank"
-                      style="color: var(--heading-color); text-decoration: none;"
-                      onmouseover="this.style.color='var(--accent-color)'"
-                      onmouseout="this.style.color='var(--heading-color)'">
+                  <h4 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
+                    <a href="https://doi.org/10.1016/j.procs.2025.09.620" target="_blank" class="pub-title-link">
                       AI-Driven Insights into Microbial Biomarkers for Colorectal Cancer Progression
                     </a>
-                  </h5>
+                  </h4>
                   <span class="badge bg-primary rounded-pill"
                     style="font-size: 0.75rem; padding: 0.5em 0.8em; margin-left:15px; white-space:nowrap;">
-                    <i class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
+                    <i aria-hidden="true" class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
                   </span>
                 </div>
                 <p class="card-text mb-1" style="font-size: 0.95rem; color: #444;">
-                  <i class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i>G. Gargano,
+                  <i aria-hidden="true" class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i>G. Gargano,
                   <u>G. Settembre</u>, N. Del Buono
                 </p>
                 <p class="card-text mb-0" style="font-size: 0.9rem; color: #666; font-style: italic;">
-                  <i class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Proceedings of
+                  <i aria-hidden="true" class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Proceedings of
                   Knowledge Based and Intelligent information
                   and Engineering Systems, KES 2025. Procedia Computer Science, vol. 270, pp. 4936-4945
                 </p>
@@ -760,26 +757,23 @@
               style="border-radius: 10px; border-left: 4px solid var(--accent-color) !important;">
               <div class="card-body" style="padding: 1rem;">
                 <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h5 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
-                    <a href="https://link.springer.com/article/10.1186/s40323-025-00313-6" target="_blank"
-                      style="color: var(--heading-color); text-decoration: none;"
-                      onmouseover="this.style.color='var(--accent-color)'"
-                      onmouseout="this.style.color='var(--heading-color)'">
+                  <h4 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
+                    <a href="https://link.springer.com/article/10.1186/s40323-025-00313-6" target="_blank" class="pub-title-link">
                       Advancing blind hyperspectral unmixing in remote sensing: comparing deep-inspired subspace
                       learning methods
                     </a>
-                  </h5>
+                  </h4>
                   <span class="badge bg-success rounded-pill"
                     style="font-size: 0.75rem; padding: 0.5em 0.8em; margin-left:15px; white-space:nowrap;">
-                    <i class="bi bi-journal-text" style="margin-right:4px;"></i>Journal Article
+                    <i aria-hidden="true" class="bi bi-journal-text" style="margin-right:4px;"></i>Journal Article
                   </span>
                 </div>
                 <p class="card-text mb-1" style="font-size: 0.95rem; color: #444;">
-                  <i class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
+                  <i aria-hidden="true" class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
                     Settembre</u>, F. Esposito, N. Del Buono
                 </p>
                 <p class="card-text mb-0" style="font-size: 0.9rem; color: #666; font-style: italic;">
-                  <i class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Advanced Modeling
+                  <i aria-hidden="true" class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Advanced Modeling
                   and Simulation in Engineering Sciences.
                   vol. 12 (30).
                 </p>
@@ -792,27 +786,24 @@
               style="border-radius: 10px; border-left: 4px solid var(--accent-color) !important;">
               <div class="card-body" style="padding: 1rem;">
                 <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h5 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
-                    <a href="https://doi.org/10.1016/j.matcom.2024.10.034" target="_blank"
-                      style="color: var(--heading-color); text-decoration: none;"
-                      onmouseover="this.style.color='var(--accent-color)'"
-                      onmouseout="this.style.color='var(--heading-color)'">
+                  <h4 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
+                    <a href="https://doi.org/10.1016/j.matcom.2024.10.034" target="_blank" class="pub-title-link">
                       A Land Cover Change Framework Analyzing Wildfire-affected Areas in Bitemporal PRISMA Hyperspectral
                       Images
                     </a>
-                  </h5>
+                  </h4>
                   <span class="badge bg-success rounded-pill"
                     style="font-size: 0.75rem; padding: 0.5em 0.8em; margin-left:15px; white-space:nowrap;">
-                    <i class="bi bi-journal-text" style="margin-right:4px;"></i>Journal Article
+                    <i aria-hidden="true" class="bi bi-journal-text" style="margin-right:4px;"></i>Journal Article
                   </span>
                 </div>
                 <p class="card-text mb-1" style="font-size: 0.95rem; color: #444;">
-                  <i class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
+                  <i aria-hidden="true" class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
                     Settembre</u>, N. Taggio, N. Del Buono, F. Esposito, P. Di Lauro, A.
                   Aiello
                 </p>
                 <p class="card-text mb-0" style="font-size: 0.9rem; color: #666; font-style: italic;">
-                  <i class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Mathematics and
+                  <i aria-hidden="true" class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Mathematics and
                   Computers in Simulation, vol. 229 (2024),
                   pp.855-866
                 </p>
@@ -825,26 +816,23 @@
               style="border-radius: 10px; border-left: 4px solid var(--accent-color) !important;">
               <div class="card-body" style="padding: 1rem;">
                 <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h5 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
-                    <a href="https://doi.org/10.1016/j.jcmds.2024.100103" target="_blank"
-                      style="color: var(--heading-color); text-decoration: none;"
-                      onmouseover="this.style.color='var(--accent-color)'"
-                      onmouseout="this.style.color='var(--heading-color)'">
+                  <h4 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
+                    <a href="https://doi.org/10.1016/j.jcmds.2024.100103" target="_blank" class="pub-title-link">
                       Enhanced MRI brain tumor detection and classification via topological data analysis and low-rank
                       tensor decomposition
                     </a>
-                  </h5>
+                  </h4>
                   <span class="badge bg-success rounded-pill"
                     style="font-size: 0.75rem; padding: 0.5em 0.8em; margin-left:15px; white-space:nowrap;">
-                    <i class="bi bi-journal-text" style="margin-right:4px;"></i>Journal Article
+                    <i aria-hidden="true" class="bi bi-journal-text" style="margin-right:4px;"></i>Journal Article
                   </span>
                 </div>
                 <p class="card-text mb-1" style="font-size: 0.95rem; color: #444;">
-                  <i class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i>S.G. De
+                  <i aria-hidden="true" class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i>S.G. De
                   Benedictis, G. Gargano, <u>G. Settembre</u>
                 </p>
                 <p class="card-text mb-0" style="font-size: 0.9rem; color: #666; font-style: italic;">
-                  <i class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Journal of
+                  <i aria-hidden="true" class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Journal of
                   Computational Mathematics and Data Science, vol.
                   13 (2024), p. 100103
                 </p>
@@ -857,26 +845,23 @@
               style="border-radius: 10px; border-left: 4px solid var(--accent-color) !important;">
               <div class="card-body" style="padding: 1rem;">
                 <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h5 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
-                    <a href="http://dx.doi.org/10.1109/IGARSS53475.2024.10642930" target="_blank"
-                      style="color: var(--heading-color); text-decoration: none;"
-                      onmouseover="this.style.color='var(--accent-color)'"
-                      onmouseout="this.style.color='var(--heading-color)'">
+                  <h4 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
+                    <a href="http://dx.doi.org/10.1109/IGARSS53475.2024.10642930" target="_blank" class="pub-title-link">
                       Deep NMF and Autoencoder: A Comparative Analysis for Hyperspectral Unmixing Using Prisma Real
                       Images
                     </a>
-                  </h5>
+                  </h4>
                   <span class="badge bg-primary rounded-pill"
                     style="font-size: 0.75rem; padding: 0.5em 0.8em; margin-left:15px; white-space:nowrap;">
-                    <i class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
+                    <i aria-hidden="true" class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
                   </span>
                 </div>
                 <p class="card-text mb-1" style="font-size: 0.95rem; color: #444;">
-                  <i class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
+                  <i aria-hidden="true" class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
                     Settembre</u>, N. Del Buono, F. Esposito, N. Taggio
                 </p>
                 <p class="card-text mb-0" style="font-size: 0.9rem; color: #666; font-style: italic;">
-                  <i class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>IGARSS 2024 -
+                  <i aria-hidden="true" class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>IGARSS 2024 -
                   2024 IEEE International Geoscience and Remote
                   Sensing Symposium, pp. 3708-3712
                 </p>
@@ -889,26 +874,23 @@
               style="border-radius: 10px; border-left: 4px solid var(--accent-color) !important;">
               <div class="card-body" style="padding: 1rem;">
                 <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h5 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
-                    <a href="https://doi.org/10.1007/978-3-031-74633-8_30" target="_blank"
-                      style="color: var(--heading-color); text-decoration: none;"
-                      onmouseover="this.style.color='var(--accent-color)'"
-                      onmouseout="this.style.color='var(--heading-color)'">
+                  <h4 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
+                    <a href="https://doi.org/10.1007/978-3-031-74633-8_30" target="_blank" class="pub-title-link">
                       Low-rank hierarchical clustering of PRISMA hyperspectral images to identify burned areas
                     </a>
-                  </h5>
+                  </h4>
                   <span class="badge bg-primary rounded-pill"
                     style="font-size: 0.75rem; padding: 0.5em 0.8em; margin-left:15px; white-space:nowrap;">
-                    <i class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
+                    <i aria-hidden="true" class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
                   </span>
                 </div>
                 <p class="card-text mb-1" style="font-size: 0.95rem; color: #444;">
-                  <i class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
+                  <i aria-hidden="true" class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
                     Settembre</u>, N. Taggio, N. Del Buono, A. Aiello, F.
                   Esposito
                 </p>
                 <p class="card-text mb-0" style="font-size: 0.9rem; color: #666; font-style: italic;">
-                  <i class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Proceedings
+                  <i aria-hidden="true" class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Proceedings
                   Machine Learning and Principles and Practice of
                   Knowledge Discovery in Databases. ECML PKDD 2023. Communications in Computer and Information Science,
                   vol
@@ -923,26 +905,23 @@
               style="border-radius: 10px; border-left: 4px solid var(--accent-color) !important;">
               <div class="card-body" style="padding: 1rem;">
                 <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h5 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
-                    <a href="https://doi.org/10.1107/S1600576723000596" target="_blank"
-                      style="color: var(--heading-color); text-decoration: none;"
-                      onmouseover="this.style.color='var(--accent-color)'"
-                      onmouseout="this.style.color='var(--heading-color)'">
+                  <h4 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
+                    <a href="https://doi.org/10.1107/S1600576723000596" target="_blank" class="pub-title-link">
                       CrystalMELA: a new crystallographic machine learning platform for crystal system determination
                     </a>
-                  </h5>
+                  </h4>
                   <span class="badge bg-success rounded-pill"
                     style="font-size: 0.75rem; padding: 0.5em 0.8em; margin-left:15px; white-space:nowrap;">
-                    <i class="bi bi-journal-text" style="margin-right:4px;"></i>Journal Article
+                    <i aria-hidden="true" class="bi bi-journal-text" style="margin-right:4px;"></i>Journal Article
                   </span>
                 </div>
                 <p class="card-text mb-1" style="font-size: 0.95rem; color: #444;">
-                  <i class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i>N. Corriero,
+                  <i aria-hidden="true" class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i>N. Corriero,
                   R. Rizzi, <u>G. Settembre</u>, N. Del Buono, D.
                   Diacono
                 </p>
                 <p class="card-text mb-0" style="font-size: 0.9rem; color: #666; font-style: italic;">
-                  <i class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Journal of
+                  <i aria-hidden="true" class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Journal of
                   Applied Crystallography vol. 56, pt. 2 (2023)
                 </p>
               </div>
@@ -954,26 +933,23 @@
               style="border-radius: 10px; border-left: 4px solid var(--accent-color) !important;">
               <div class="card-body" style="padding: 1rem;">
                 <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h5 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
-                    <a href="https://doi.org/10.1007/978-3-031-25599-1_8" target="_blank"
-                      style="color: var(--heading-color); text-decoration: none;"
-                      onmouseover="this.style.color='var(--accent-color)'"
-                      onmouseout="this.style.color='var(--heading-color)'">
+                  <h4 class="card-title mb-0" style="font-size: 1.1rem; font-weight: 600; line-height: 1.4;">
+                    <a href="https://doi.org/10.1007/978-3-031-25599-1_8" target="_blank" class="pub-title-link">
                       Machine Learning approaches for Predicting Crystal Systems: A brief Review and a case study
                     </a>
-                  </h5>
+                  </h4>
                   <span class="badge bg-primary rounded-pill"
                     style="font-size: 0.75rem; padding: 0.5em 0.8em; margin-left:15px; white-space:nowrap;">
-                    <i class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
+                    <i aria-hidden="true" class="bi bi-file-earmark-text" style="margin-right:4px;"></i>Conference Paper
                   </span>
                 </div>
                 <p class="card-text mb-1" style="font-size: 0.95rem; color: #444;">
-                  <i class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
+                  <i aria-hidden="true" class="bi bi-person-fill" style="color: var(--accent-color); margin-right: 5px;"></i><u>G.
                     Settembre</u>, N. Corriero, N. Del Buono, F. Esposito, R.
                   Rizzi
                 </p>
                 <p class="card-text mb-0" style="font-size: 0.9rem; color: #666; font-style: italic;">
-                  <i class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Proceedings
+                  <i aria-hidden="true" class="bi bi-building" style="color: var(--accent-color); margin-right: 5px;"></i>Proceedings
                   Machine Learning, Optimization, and Data Science.
                   LOD 2022. Lecture
                   Notes in Computer Science, vol 13810. pp. 93-107, Springer, Cham
@@ -1012,6 +988,11 @@
                 background-color: #eef2f5;
               }
 
+              .custom-accordion .accordion-button:focus-visible {
+                outline: 3px solid var(--accent-text-color);
+                outline-offset: 2px;
+              }
+
               .custom-accordion .accordion-button:not(.collapsed) {
                 background-color: #eef2f5 !important;
                 color: var(--accent-color) !important;
@@ -1046,7 +1027,7 @@
                   <button class="accordion-button" type="button" data-bs-toggle="collapse"
                     data-bs-target="#collapsePresentations" aria-expanded="true" aria-controls="collapsePresentations"
                     style="background-color: #f8f9fa; color: var(--heading-color); font-weight: 600; padding: 15px 20px; border-radius: 8px;">
-                    <i class="bi bi-easel" style="margin-right: 10px; color: var(--accent-color);"></i> Oral/Poster
+                    <i aria-hidden="true" class="bi bi-easel" style="margin-right: 10px; color: var(--accent-color);"></i> Oral/Poster
                     Presentations
                   </button>
                 </h2>
@@ -1119,7 +1100,7 @@
                   <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                     data-bs-target="#collapseOrganizing" aria-expanded="false" aria-controls="collapseOrganizing"
                     style="background-color: #f8f9fa; color: var(--heading-color); font-weight: 600; padding: 15px 20px; border-radius: 8px;">
-                    <i class="bi bi-people-fill" style="margin-right: 10px; color: var(--accent-color);"></i> Organizing
+                    <i aria-hidden="true" class="bi bi-people-fill" style="margin-right: 10px; color: var(--accent-color);"></i> Organizing
                     & Technical Program Committee
                   </button>
                 </h2>
@@ -1182,7 +1163,7 @@
                   <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                     data-bs-target="#collapseReviewing" aria-expanded="false" aria-controls="collapseReviewing"
                     style="background-color: #f8f9fa; color: var(--heading-color); font-weight: 600; padding: 15px 20px; border-radius: 8px;">
-                    <i class="bi bi-check2-circle" style="margin-right: 10px; color: var(--accent-color);"></i> Journal
+                    <i aria-hidden="true" class="bi bi-check2-circle" style="margin-right: 10px; color: var(--accent-color);"></i> Journal
                     & Conference Reviewing
                   </button>
                 </h2>
@@ -1230,7 +1211,7 @@
                   <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                     data-bs-target="#collapseProjects" aria-expanded="false" aria-controls="collapseProjects"
                     style="background-color: #f8f9fa; color: var(--heading-color); font-weight: 600; padding: 15px 20px; border-radius: 8px;">
-                    <i class="bi bi-suitcase-lg" style="margin-right: 10px; color: var(--accent-color);"></i> Projects
+                    <i aria-hidden="true" class="bi bi-suitcase-lg" style="margin-right: 10px; color: var(--accent-color);"></i> Projects
                   </button>
                 </h2>
                 <div id="collapseProjects" class="accordion-collapse collapse " aria-labelledby="headingProjects"
@@ -1258,7 +1239,7 @@
                   <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                     data-bs-target="#collapseTeaching" aria-expanded="false" aria-controls="collapseTeaching"
                     style="background-color: #f8f9fa; color: var(--heading-color); font-weight: 600; padding: 15px 20px; border-radius: 8px;">
-                    <i class="bi bi-eyeglasses" style="margin-right: 10px; color: var(--accent-color);"></i> Tutoring
+                    <i aria-hidden="true" class="bi bi-eyeglasses" style="margin-right: 10px; color: var(--accent-color);"></i> Tutoring
                     and Teaching
                   </button>
                 </h2>
@@ -1286,7 +1267,7 @@
                   <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                     data-bs-target="#collapseOthers" aria-expanded="false" aria-controls="collapseOthers"
                     style="background-color: #f8f9fa; color: var(--heading-color); font-weight: 600; padding: 15px 20px; border-radius: 8px;">
-                    <i class="bi bi-calendar-week" style="margin-right: 10px; color: var(--accent-color);"></i> Others
+                    <i aria-hidden="true" class="bi bi-calendar-week" style="margin-right: 10px; color: var(--accent-color);"></i> Others
                     (Events)
                   </button>
                 </h2>
@@ -1345,56 +1326,56 @@
             <div class="swiper-slide">
               <div class="gallery-item">
                 <a href="assets/img/IMG_8246.JPG" class="glightbox" data-gallery="gallery-photogallery">
-                  <img src="assets/img/IMG_8246.JPG" alt="PHDDefence" class="img-fluid" loading="lazy">
+                  <img src="assets/img/IMG_8246.JPG" alt="Gaetano Settembre with colleagues on his Ph.D. defence day at the University of Bari Aldo Moro" class="img-fluid" loading="lazy">
                 </a>
               </div>
             </div>
             <div class="swiper-slide">
               <div class="gallery-item">
                 <a href="assets/img/File_016.jpg" class="glightbox" data-gallery="gallery-photogallery">
-                  <img src="assets/img/File_016.jpg" alt="GAIA Winter School 2025" class="img-fluid" loading="lazy">
+                  <img src="assets/img/File_016.jpg" alt="Group photo of the participants of the GAIA 2025 Winter School in Rimini" class="img-fluid" loading="lazy">
                 </a>
               </div>
             </div>
             <div class="swiper-slide">
               <div class="gallery-item">
                 <a href="assets/img/IMG_6262.JPG" class="glightbox" data-gallery="gallery-photogallery">
-                  <img src="assets/img/IMG_6262.JPG" alt="SIMAI 2025" class="img-fluid" loading="lazy">
+                  <img src="assets/img/IMG_6262.JPG" alt="Selfie with colleagues by the sea during the SIMAI 2025 congress in Trieste" class="img-fluid" loading="lazy">
                 </a>
               </div>
             </div>
             <div class="swiper-slide">
               <div class="gallery-item">
                 <a href="assets/img/IMG_4229.jpg" class="glightbox" data-gallery="gallery-photogallery">
-                  <img src="assets/img/IMG_4229.jpg" alt="UMI2025" class="img-fluid" loading="lazy">
+                  <img src="assets/img/IMG_4229.jpg" alt="Gaetano Settembre with two colleagues at the UMI Math4AIML 2025 workshop in Bari" class="img-fluid" loading="lazy">
                 </a>
               </div>
             </div>
             <div class="swiper-slide">
               <div class="gallery-item">
                 <a href="assets/img/IMG_0511.JPG" class="glightbox" data-gallery="gallery-photogallery">
-                  <img src="assets/img/IMG_0511.JPG" alt="IGARSS 2024" class="img-fluid" loading="lazy">
+                  <img src="assets/img/IMG_0511.JPG" alt="Gaetano Settembre with a colleague in front of the IGARSS 2024 backdrop in Athens" class="img-fluid" loading="lazy">
                 </a>
               </div>
             </div>
             <div class="swiper-slide">
               <div class="gallery-item">
                 <a href="assets/img/IMG_8643.jpg" class="glightbox" data-gallery="gallery-photogallery">
-                  <img src="assets/img/IMG_8643.jpg" alt="ICIAP 2025" class="img-fluid" loading="lazy">
+                  <img src="assets/img/IMG_8643.jpg" alt="With the workshop organizers at ICIAP 2025 in Rome" class="img-fluid" loading="lazy">
                 </a>
               </div>
             </div>
             <div class="swiper-slide">
               <div class="gallery-item">
                 <a href="assets/img/IMG_3561.JPG" class="glightbox" data-gallery="gallery-photogallery">
-                  <img src="assets/img/IMG_3561.JPG" alt="Kleanthis Grecia" class="img-fluid" loading="lazy">
+                  <img src="assets/img/IMG_3561.JPG" alt="With Kleanthis at the Remote Sensing Laboratory of the National Technical University of Athens" class="img-fluid" loading="lazy">
                 </a>
               </div>
             </div>
             <div class="swiper-slide">
               <div class="gallery-item">
                 <a href="assets/img/IMG_4002.jpg" class="glightbox" data-gallery="gallery-photogallery">
-                  <img src="assets/img/IMG_4002.jpg" alt="PRIMO 2023" class="img-fluid" loading="lazy">
+                  <img src="assets/img/IMG_4002.jpg" alt="Group photo of the participants of the PRIMO 2023 workshop in Bari" class="img-fluid" loading="lazy">
                 </a>
               </div>
             </div>
@@ -1412,6 +1393,9 @@
           <div class="swiper-pagination"></div>
           <div class="swiper-button-prev"></div>
           <div class="swiper-button-next"></div>
+        </div>
+        <div class="text-center">
+          <button type="button" class="btn-site gallery-toggle" aria-pressed="false">Pause slideshow</button>
         </div>
       </div>
 
@@ -1437,7 +1421,7 @@
               <div class="row gy-4">
                 <div class="col-md-6">
                   <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-                    <i class="bi bi-geo-alt flex-shrink-0"></i>
+                    <i aria-hidden="true" class="bi bi-geo-alt flex-shrink-0"></i>
                     <div>
                       <h3>Address</h3>
                       <p>Open Space, Leonardo S.p.A.<br>
@@ -1448,7 +1432,7 @@
 
                 <div class="col-md-6">
                   <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-                    <i class="bi bi-envelope flex-shrink-0"></i>
+                    <i aria-hidden="true" class="bi bi-envelope flex-shrink-0"></i>
                     <div style="word-break: break-all;">
                       <h3>Emails</h3>
                       <p style="font-size: 0.9em; margin-bottom: 0;">
@@ -1464,7 +1448,7 @@
                 </div>
               </div>
 
-              <iframe class="mt-4 rounded"
+              <iframe class="mt-4 rounded" title="Map: Leonardo S.p.A., Campi Bisenzio (FI)"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d66966.49242656888!2d11.13047382620722!3d43.82265215045326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132a5810f263b247%3A0x1f9e667c8bd6f5ed!2sLeonardo%20S.p.A.!5e0!3m2!1sit!2sit!4v1766413589941!5m2!1sit!2sit"
                 frameborder="0" style="border:0; width: 100%; height: 350px;" allowfullscreen="" loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -1499,7 +1483,7 @@
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i
       class="bi bi-arrow-up-short"></i></a>
 
   <!-- Vendor JS Files -->

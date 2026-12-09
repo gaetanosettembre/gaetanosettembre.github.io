@@ -39,8 +39,12 @@
 
 <body class="index-page">
 
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <button type="button" class="header-toggle d-xl-none bi bi-list" aria-label="Open navigation menu"
+    aria-expanded="false" aria-controls="header"></button>
+
   <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
 
     <div class="profile-img">
       <img src="assets/img/profile_2026_400.jpg" alt="Profile photo of Gaetano Settembre" class="img-fluid rounded-circle">
@@ -51,35 +55,35 @@
     </a>
 
     <div class="social-links text-center">
-      <a href="https://scholar.google.com/citations?hl=it&user=LheWAmcAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" class="icon icon-xs"><i
+      <a href="https://scholar.google.com/citations?hl=it&user=LheWAmcAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" class="icon icon-xs" aria-label="Google Scholar (opens in a new tab)"><i
           class="ai ai-google-scholar"></i></a>
-      <a href="https://www.researchgate.net/profile/Gaetano-Settembre" target="_blank" class="researchgate"><i
+      <a href="https://www.researchgate.net/profile/Gaetano-Settembre" target="_blank" class="researchgate" aria-label="ResearchGate (opens in a new tab)"><i
           class="ai ai-researchgate"></i></a>
-      <a href="https://orcid.org/0000-0002-0592-8575" target="_blank" class="orcid"><i class="ai ai-orcid"></i></a>
-      <a href="https://www.scopus.com/authid/detail.uri?authorId=58160803600" target="_blank" class="scopus"><i
+      <a href="https://orcid.org/0000-0002-0592-8575" target="_blank" class="orcid" aria-label="ORCID (opens in a new tab)"><i aria-hidden="true" class="ai ai-orcid"></i></a>
+      <a href="https://www.scopus.com/authid/detail.uri?authorId=58160803600" target="_blank" class="scopus" aria-label="Scopus (opens in a new tab)"><i
           class="ai ai-scopus"></i></a>
-      <a href="https://www.webofscience.com/wos/author/record/HOF-3514-2023" target="_blank" class="clarivate"><i
+      <a href="https://www.webofscience.com/wos/author/record/HOF-3514-2023" target="_blank" class="clarivate" aria-label="Web of Science (opens in a new tab)"><i
           class="ai ai-clarivate"></i></a>
-      <a href="https://www.linkedin.com/in/gaetano-settembre/" target="_blank" class="linkedin"><i
+      <a href="https://www.linkedin.com/in/gaetano-settembre/" target="_blank" class="linkedin" aria-label="LinkedIn (opens in a new tab)"><i
           class="bi bi-linkedin"></i></a>
     </div>
 
     <nav id="navmenu" class="navmenu">
       <ul>
-        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="index.html#about"><i class="bi bi-person navicon"></i>About me</a></li>
-        <li><a href="index.html#skills"><i class="bi bi-tools navicon"></i>Skills</a></li>
-        <li><a href="index.html#resume"><i class="bi bi-card-list navicon"></i>Resume</a></li>
-        <li><a href="index.html#portfolio"><i class="bi bi-vector-pen navicon"></i> Publications</a></li>
-        <li><a href="index.html#services"><i class="bi bi-activity navicon"></i> Activities</a></li>
-        <li><a href="index.html#photogallery"><i class="bi bi-images navicon"></i> Photo Gallery</a></li>
-        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+        <li><a href="index.html#hero"><i aria-hidden="true" class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="index.html#about"><i aria-hidden="true" class="bi bi-person navicon"></i>About me</a></li>
+        <li><a href="index.html#skills"><i aria-hidden="true" class="bi bi-tools navicon"></i>Skills</a></li>
+        <li><a href="index.html#resume"><i aria-hidden="true" class="bi bi-card-list navicon"></i>Resume</a></li>
+        <li><a href="index.html#portfolio"><i aria-hidden="true" class="bi bi-vector-pen navicon"></i> Publications</a></li>
+        <li><a href="index.html#services"><i aria-hidden="true" class="bi bi-activity navicon"></i> Activities</a></li>
+        <li><a href="index.html#photogallery"><i aria-hidden="true" class="bi bi-images navicon"></i> Photo Gallery</a></li>
+        <li><a href="index.html#contact"><i aria-hidden="true" class="bi bi-envelope navicon"></i> Contact</a></li>
       </ul>
     </nav>
 
   </header>
 
-  <main class="main">
+  <main class="main" id="main">
 
     <!-- Privacy Policy Section -->
     <section id="privacy-policy" class="privacy-policy section">
@@ -184,7 +188,7 @@
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i
       class="bi bi-arrow-up-short"></i></a>
 
   <!-- Vendor JS Files -->
