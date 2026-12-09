@@ -136,6 +136,23 @@
   }
 
   /**
+   * Animate the skills items on reveal
+   */
+  let skillsAnimation = document.querySelectorAll('.skills-animation');
+  skillsAnimation.forEach((item) => {
+    new Waypoint({
+      element: item,
+      offset: '80%',
+      handler: function(direction) {
+        let progress = item.querySelectorAll('.progress .progress-bar');
+        progress.forEach(el => {
+          el.style.width = el.getAttribute('aria-valuenow') + '%';
+        });
+      }
+    });
+  });
+
+  /**
    * Initiate glightbox
    */
   const glightbox = GLightbox({
@@ -236,6 +253,60 @@
   }
 
   window.addEventListener("load", initPhotoGallery);
+
+  /**
+   * Contact form: sends the message to a Google Apps Script web app
+   * (see _apps-script/contact-form.gs), which emails it to me.
+   */
+  const contactForm = document.querySelector('#contact-form');
+  if (contactForm) {
+    const status = contactForm.querySelector('#cf-status');
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
+    const shownAt = Date.now();
+    const messages = {
+      sending: 'Sending\u2026',
+      ok: 'Thank you! Your message has been sent. I will get back to you as soon as possible.',
+      too_fast: 'Please take a moment to review your message, then send it again.',
+      invalid: 'Please check that all fields are filled in and that your email address is correct.',
+      rate_limited: 'Too many messages have been sent in the last hour. Please try again later.',
+      error: 'Sorry, the message could not be sent. Please try again later or contact me on LinkedIn.'
+    };
+
+    function setStatus(text, kind) {
+      status.classList.remove('is-success', 'is-error');
+      if (kind) status.classList.add(kind);
+      status.textContent = text;
+    }
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const endpoint = contactForm.dataset.endpoint;
+      if (!endpoint) {
+        setStatus(messages.error, 'is-error');
+        return;
+      }
+
+      const data = new URLSearchParams(new FormData(contactForm));
+      data.append('elapsed', String(Date.now() - shownAt));
+
+      submitBtn.disabled = true;
+      setStatus(messages.sending);
+      try {
+        const response = await fetch(endpoint, { method: 'POST', body: data });
+        const result = await response.json();
+        if (result.ok) {
+          contactForm.reset();
+          setStatus(messages.ok, 'is-success');
+        } else {
+          setStatus(messages[result.error] || messages.error, 'is-error');
+        }
+      } catch (err) {
+        setStatus(messages.error, 'is-error');
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+  }
 
   /**
    * Correct scrolling position upon page load for URLs containing hash links.

@@ -697,51 +697,38 @@ section,
 /*--------------------------------------------------------------
 # Skills Section
 --------------------------------------------------------------*/
-.skills .skill-card {
-  height: 100%;
-  padding: 24px;
-  background: var(--surface-color);
-  border-radius: 10px;
-  border-top: 3px solid var(--accent-color);
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+.skills .progress {
+  height: 60px;
+  display: block;
+  background: none;
+  border-radius: 0;
 }
 
-.skills .skill-card h3 {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 8px;
-  font-size: 18px;
-  font-weight: 700;
-}
-
-.skills .skill-card h3 i {
-  color: var(--accent-text-color);
-  font-size: 22px;
-}
-
-.skills .skill-card p {
-  margin-bottom: 14px;
-  font-size: 15px;
-  color: color-mix(in srgb, var(--default-color), transparent 15%);
-}
-
-.skills .skill-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0;
+.skills .progress .skill {
+  color: var(--heading-color);
   padding: 0;
-  list-style: none;
+  margin: 0 0 6px 0;
+  text-transform: uppercase;
+  display: block;
+  font-weight: 600;
+  font-family: var(--heading-font);
 }
 
-.skills .skill-tags li {
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--accent-color), transparent 88%);
-  color: var(--default-color);
-  font-size: 13px;
-  line-height: 1.4;
+.skills .progress .skill .val {
+  float: right;
+  font-style: normal;
+}
+
+.skills .progress-bar-wrap {
+  background: color-mix(in srgb, var(--default-color), transparent 90%);
+  height: 10px;
+}
+
+.skills .progress-bar {
+  width: 1px;
+  height: 10px;
+  transition: 0.9s;
+  background-color: var(--accent-color);
 }
 
 /*--------------------------------------------------------------
@@ -1520,4 +1507,85 @@ button:focus-visible,
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/*--------------------------------------------------------------
+# Contact form and map
+--------------------------------------------------------------*/
+.contact .contact-location {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.contact .contact-location .info-item {
+  margin-bottom: 24px;
+}
+
+.contact .contact-map {
+  flex-grow: 1;
+  width: 100%;
+  min-height: 320px;
+  border: 0;
+}
+
+.contact .contact-form-title {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.contact .php-email-form .form-label {
+  margin-bottom: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.contact .php-email-form input[type=text]:focus,
+.contact .php-email-form input[type=email]:focus,
+.contact .php-email-form textarea:focus {
+  border-color: var(--accent-text-color);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+/* Template button colour was below 4.5:1 with white text */
+.contact .php-email-form button[type=submit] {
+  background: var(--accent-text-color);
+}
+
+.contact .php-email-form button[type=submit]:hover,
+.contact .php-email-form button[type=submit]:focus-visible {
+  background: #235f66;
+}
+
+.contact .php-email-form button[type=submit]:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.contact .cf-note {
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+
+.contact .cf-status {
+  margin: 14px 0 0;
+  font-weight: 500;
+}
+
+.contact .cf-status.is-success {
+  color: #1e6b3a;
+}
+
+.contact .cf-status.is-error {
+  color: #b02a37;
+}
+
+/* Honeypot field: off-screen, never shown to people */
+.contact .cf-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
